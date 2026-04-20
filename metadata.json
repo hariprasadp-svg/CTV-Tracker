@@ -1,0 +1,6 @@
+{
+  "name": "CTV Ad Request Monitor",
+  "description": "AI-powered CTV ad request monitoring dashboard. Extract metrics from Looker Studio screenshots and track performance across regions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
